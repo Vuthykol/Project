@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.top{
+    font-size: 40px;
+    color: red;
+    text-align: center;
+}
+.top1{
+    font-size: 25px;
+    color: black;
+    text-align: center;
+}
+#bar{
+    background-color: grey;
+    border: 2px solid black;
+    height: 50px;
+}
+#bar ul {
+    color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    list-style-type: none;
+    padding-top: 10px;
+    margin: 0;
+}
+#bar ul li{
+    margin: 0 10px;
+}
+
+#bar ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    font-size: large;
+}
+
+.h2-1{
+    font-size: 30px;
+    text-align: center;
+    padding-top: 10px;
+}
